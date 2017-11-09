@@ -14,6 +14,6 @@
 
 ### legel 3 heading
 
-## heading with link: [ClearCode Inc.](http://www.wclear-code.com/)
+## heading with link: [ClearCode Inc.](http://www.clear-code.com/)
 
 ## heading with special characters: "#$%&'()-{}`*+?><
